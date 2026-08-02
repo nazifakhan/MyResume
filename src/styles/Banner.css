@@ -1,0 +1,903 @@
+
+.banner {
+  position: relative;
+  min-height: 100vh;
+  width: 100%;
+  background: #050507;
+  color: #ffffff;
+  overflow: hidden;
+  padding-top: 78px;
+}
+.banner::before {
+  content: "";
+  position: absolute;
+  width: 600px;
+  height: 600px;
+  top: 5%;
+  right: -200px;
+  background: radial-gradient(
+    circle,
+    rgba(139, 92, 246, 0.18),
+    transparent 65%
+  );
+  pointer-events: none;
+}
+
+.banner::after {
+  content: "";
+
+  position: absolute;
+
+  width: 450px;
+  height: 450px;
+
+  bottom: -150px;
+  left: -150px;
+
+  background: radial-gradient(
+    circle,
+    rgba(124, 58, 237, 0.12),
+    transparent 65%
+  );
+
+  pointer-events: none;
+}
+
+
+/* =========================================
+   CONTAINER
+========================================= */
+
+.banner-container {
+  position: relative;
+
+  z-index: 2;
+
+  width: min(1200px, 90%);
+
+  min-height: calc(100vh - 78px);
+
+  margin: 0 auto;
+
+  display: grid;
+
+  grid-template-columns: 1fr 1fr;
+
+  align-items: center;
+
+  gap: 60px;
+}
+
+
+/* =========================================
+   LEFT CONTENT
+========================================= */
+
+.banner-content {
+  max-width: 620px;
+}
+
+
+/* Small intro */
+
+.banner-intro {
+  margin-bottom: 15px;
+
+  color: #a78bfa;
+
+  font-size: 15px;
+
+  font-weight: 600;
+
+  letter-spacing: 2px;
+}
+
+.banner-intro::before {
+  content: "";
+
+  display: inline-block;
+
+  width: 28px;
+  height: 1px;
+
+  margin-right: 10px;
+
+  vertical-align: middle;
+
+  background: #8b5cf6;
+}
+
+
+/* =========================================
+   TITLE
+========================================= */
+
+.banner-title {
+  margin: 0;
+
+  font-size: clamp(55px, 7vw, 88px);
+
+  line-height: 0.95;
+
+  font-weight: 800;
+
+  letter-spacing: -4px;
+
+  background: linear-gradient(
+    135deg,
+    #ffffff 20%,
+    #c4b5fd 80%
+  );
+
+  -webkit-background-clip: text;
+
+  -webkit-text-fill-color: transparent;
+
+  background-clip: text;
+}
+
+
+/* =========================================
+   ROLE
+========================================= */
+
+.banner-role {
+  margin-top: 22px;
+
+  margin-bottom: 20px;
+
+  font-size: clamp(24px, 3vw, 36px);
+
+  font-weight: 600;
+
+  color: #8b5cf6;
+
+  letter-spacing: -1px;
+}
+
+
+/* =========================================
+   DESCRIPTION
+========================================= */
+
+.banner-description {
+  max-width: 560px;
+
+  color: #a1a1aa;
+
+  font-size: 16px;
+
+  line-height: 1.8;
+
+  margin-bottom: 25px;
+}
+
+
+/* =========================================
+   TECHNOLOGIES
+========================================= */
+
+.banner-tech {
+  display: flex;
+
+  flex-wrap: wrap;
+
+  gap: 9px;
+
+  margin-bottom: 30px;
+}
+
+.banner-tech span {
+  padding: 7px 12px;
+
+  border-radius: 20px;
+
+  border: 1px solid rgba(139, 92, 246, 0.3);
+
+  background: rgba(139, 92, 246, 0.07);
+
+  color: #c4b5fd;
+
+  font-size: 12px;
+
+  font-weight: 500;
+
+  transition: 0.25s ease;
+}
+
+.banner-tech span:hover {
+  background: rgba(139, 92, 246, 0.15);
+
+  border-color: #8b5cf6;
+
+  transform: translateY(-2px);
+}
+
+
+/* =========================================
+   BUTTONS
+========================================= */
+
+.banner-buttons {
+  display: flex;
+
+  align-items: center;
+
+  gap: 14px;
+
+  margin-bottom: 30px;
+}
+
+.banner-btn {
+  display: inline-flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  gap: 10px;
+
+  min-height: 48px;
+
+  padding: 0 21px;
+
+  border-radius: 7px;
+
+  text-decoration: none;
+
+  font-size: 13px;
+
+  font-weight: 600;
+
+  transition:
+    transform 0.25s ease,
+    background 0.25s ease,
+    border-color 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+
+/* Primary */
+
+.primary-btn {
+  background: #7c3aed;
+
+  color: #ffffff;
+
+  box-shadow:
+    0 0 25px rgba(124, 58, 237, 0.2);
+}
+
+.primary-btn:hover {
+  background: #8b5cf6;
+
+  transform: translateY(-3px);
+
+  box-shadow:
+    0 10px 30px rgba(124, 58, 237, 0.3);
+}
+
+
+/* Secondary */
+
+.secondary-btn {
+  color: #ffffff;
+
+  border: 1px solid rgba(255, 255, 255, 0.15);
+
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.secondary-btn:hover {
+  border-color: #8b5cf6;
+
+  color: #c4b5fd;
+
+  transform: translateY(-3px);
+}
+
+
+/* =========================================
+   SOCIAL LINKS
+========================================= */
+
+.banner-socials {
+  display: flex;
+
+  align-items: center;
+
+  gap: 12px;
+
+  color: #52525b;
+
+  font-size: 13px;
+}
+
+.banner-socials a {
+  color: #71717a;
+
+  text-decoration: none;
+
+  transition: color 0.25s ease;
+}
+
+.banner-socials a:hover {
+  color: #a78bfa;
+}
+
+
+/* =========================================
+   RIGHT VISUAL
+========================================= */
+
+.banner-visual {
+  position: relative;
+
+  height: 600px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+}
+
+
+/* =========================================
+   PURPLE GLOW
+========================================= */
+
+.banner-glow {
+  position: absolute;
+
+  width: 430px;
+
+  height: 430px;
+
+  border-radius: 50%;
+
+  background: radial-gradient(
+    circle,
+    rgba(139, 92, 246, 0.18),
+    rgba(76, 29, 149, 0.06) 45%,
+    transparent 70%
+  );
+
+  filter: blur(15px);
+
+  pointer-events: none;
+}
+
+
+/* =========================================
+   IMAGE FRAME
+========================================= */
+
+.image-frame {
+  position: relative;
+
+  z-index: 2;
+
+  width: 100%;
+
+  max-width: 610px;
+
+  border-radius: 20px;
+
+  overflow: hidden;
+
+  background: #08080c;
+
+  border: 1px solid rgba(139, 92, 246, 0.18);
+
+  box-shadow:
+    0 25px 80px rgba(0, 0, 0, 0.65),
+    0 0 50px rgba(139, 92, 246, 0.08);
+}
+
+
+/* Image */
+
+.developer-image {
+  width: 100%;
+
+  height: auto;
+
+  display: block;
+
+  object-fit: cover;
+
+  transition:
+    transform 0.6s ease;
+}
+
+.image-frame:hover .developer-image {
+  transform: scale(1.025);
+}
+
+
+/* =========================================
+   IMAGE BOTTOM GRADIENT
+========================================= */
+
+.image-frame::after {
+  content: "";
+
+  position: absolute;
+
+  left: 0;
+  right: 0;
+  bottom: 0;
+
+  height: 25%;
+
+  background: linear-gradient(
+    to top,
+    rgba(5, 5, 7, 0.5),
+    transparent
+  );
+
+  pointer-events: none;
+}
+
+
+/* =========================================
+   FLOATING BADGES
+========================================= */
+
+.floating-badge {
+  position: absolute;
+
+  z-index: 5;
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 8px;
+
+  padding: 9px 12px;
+
+  border-radius: 9px;
+
+  background: rgba(10, 10, 15, 0.88);
+
+  border: 1px solid rgba(139, 92, 246, 0.35);
+
+  backdrop-filter: blur(10px);
+
+  box-shadow:
+    0 10px 30px rgba(0, 0, 0, 0.35);
+
+  animation: floatingBadge 4s ease-in-out infinite;
+}
+
+.floating-badge span {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  width: 28px;
+  height: 28px;
+
+  border-radius: 6px;
+
+  background: rgba(139, 92, 246, 0.15);
+
+  color: #c4b5fd;
+
+  font-size: 13px;
+
+  font-weight: 800;
+}
+
+.floating-badge small {
+  color: #d4d4d8;
+
+  font-size: 10px;
+
+  font-weight: 500;
+}
+
+
+/* =========================================
+   BADGE POSITIONS
+========================================= */
+
+.react-badge {
+  top: 17%;
+
+  right: 2%;
+
+  animation-delay: 0s;
+}
+
+.js-badge {
+  right: -2%;
+
+  bottom: 18%;
+
+  animation-delay: 1.2s;
+}
+
+.html-badge {
+  left: 2%;
+
+  bottom: 20%;
+
+  animation-delay: 2.2s;
+}
+
+
+/* =========================================
+   FLOAT ANIMATION
+========================================= */
+
+@keyframes floatingBadge {
+
+  0% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-10px);
+  }
+
+  100% {
+    transform: translateY(0);
+  }
+
+}
+
+
+/* =========================================
+   LARGE TABLET
+   1100px
+========================================= */
+
+@media (max-width: 1100px) {
+
+  .banner-container {
+    gap: 30px;
+  }
+
+  .banner-title {
+    font-size: clamp(52px, 7vw, 72px);
+  }
+
+  .banner-visual {
+    height: 500px;
+  }
+
+  .react-badge {
+    right: 0;
+  }
+
+  .js-badge {
+    right: -1%;
+  }
+
+}
+
+
+/* =========================================
+   TABLET
+   900px
+========================================= */
+
+@media (max-width: 900px) {
+
+  .banner {
+    padding-top: 70px;
+
+    min-height: auto;
+  }
+
+  .banner-container {
+    grid-template-columns: 1fr;
+
+    min-height: auto;
+
+    padding-top: 80px;
+
+    padding-bottom: 80px;
+
+    text-align: center;
+  }
+
+
+  /* Center content */
+
+  .banner-content {
+    max-width: 700px;
+
+    margin: 0 auto;
+  }
+
+  .banner-intro::before {
+    display: none;
+  }
+
+  .banner-description {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .banner-tech {
+    justify-content: center;
+  }
+
+  .banner-buttons {
+    justify-content: center;
+  }
+
+  .banner-socials {
+    justify-content: center;
+  }
+
+
+  /* Image */
+
+  .banner-visual {
+    width: 90%;
+
+    max-width: 650px;
+
+    height: auto;
+
+    min-height: 420px;
+
+    margin: 0 auto;
+  }
+
+  .image-frame {
+    max-width: 650px;
+  }
+
+}
+
+
+/* =========================================
+   SMALL TABLET
+   700px
+========================================= */
+
+@media (max-width: 700px) {
+
+  .banner-container {
+    width: 92%;
+
+    padding-top: 65px;
+  }
+
+  .banner-title {
+    font-size: clamp(45px, 10vw, 62px);
+
+    letter-spacing: -3px;
+  }
+
+  .banner-role {
+    font-size: 25px;
+  }
+
+  .banner-description {
+    font-size: 15px;
+
+    line-height: 1.7;
+  }
+
+  .banner-visual {
+    width: 100%;
+
+    min-height: 350px;
+  }
+
+  .floating-badge {
+    padding: 7px 9px;
+  }
+
+  .floating-badge span {
+    width: 25px;
+
+    height: 25px;
+  }
+
+  .react-badge {
+    right: 0;
+
+    top: 12%;
+  }
+
+  .js-badge {
+    right: 0;
+
+    bottom: 13%;
+  }
+
+  .html-badge {
+    left: 0;
+
+    bottom: 15%;
+  }
+
+}
+
+
+/* =========================================
+   MOBILE
+   600px
+========================================= */
+
+@media (max-width: 600px) {
+
+  .banner {
+    padding-top: 66px;
+  }
+
+  .banner-container {
+    width: 90%;
+
+    padding-top: 55px;
+
+    padding-bottom: 60px;
+
+    gap: 45px;
+  }
+
+  .banner-intro {
+    font-size: 13px;
+
+    letter-spacing: 1.5px;
+
+    margin-bottom: 12px;
+  }
+
+  .banner-title {
+    font-size: 48px;
+
+    letter-spacing: -2.5px;
+  }
+
+  .banner-role {
+    font-size: 22px;
+
+    margin-top: 16px;
+  }
+
+  .banner-description {
+    font-size: 14px;
+
+    line-height: 1.7;
+  }
+
+  .banner-tech {
+    gap: 6px;
+
+    margin-bottom: 25px;
+  }
+
+  .banner-tech span {
+    font-size: 11px;
+
+    padding: 6px 9px;
+  }
+
+
+  /* Buttons */
+
+  .banner-buttons {
+    flex-direction: column;
+
+    width: 100%;
+
+    max-width: 330px;
+
+    margin-left: auto;
+
+    margin-right: auto;
+  }
+
+  .banner-btn {
+    width: 100%;
+  }
+
+
+  /* Social */
+
+  .banner-socials {
+    gap: 9px;
+
+    font-size: 12px;
+  }
+
+
+  /* Image */
+
+  .banner-visual {
+    min-height: auto;
+
+    padding: 10px 0;
+  }
+
+  .image-frame {
+    width: 100%;
+
+    border-radius: 14px;
+  }
+
+
+  /* Floating badges smaller */
+
+  .floating-badge {
+    padding: 6px 8px;
+
+    gap: 5px;
+  }
+
+  .floating-badge span {
+    width: 22px;
+
+    height: 22px;
+
+    font-size: 10px;
+  }
+
+  .floating-badge small {
+    display: none;
+  }
+
+  .react-badge {
+    top: 7%;
+
+    right: -3%;
+  }
+
+  .js-badge {
+    bottom: 7%;
+
+    right: -3%;
+  }
+
+  .html-badge {
+    bottom: 8%;
+
+    left: -3%;
+  }
+
+}
+
+
+/* =========================================
+   SMALL MOBILE
+   400px
+========================================= */
+
+@media (max-width: 400px) {
+
+  .banner-title {
+    font-size: 42px;
+
+    letter-spacing: -2px;
+  }
+
+  .banner-role {
+    font-size: 20px;
+  }
+
+  .banner-description {
+    font-size: 13px;
+  }
+
+  .banner-socials {
+    flex-wrap: wrap;
+
+    justify-content: center;
+  }
+
+  .floating-badge {
+    transform: scale(0.85);
+  }
+
+}

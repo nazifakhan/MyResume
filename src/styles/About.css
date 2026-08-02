@@ -1,0 +1,168 @@
+.about-section{
+width:100%;
+padding:110px 0;
+background:#050507;
+color:#fff;
+}
+
+.about-container{
+width:min(1200px,90%);
+margin:auto;
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:60px;
+align-items:center;
+}
+
+.section-tag{
+display:inline-block;
+padding:8px 18px;
+border:1px solid #8b5cf6;
+border-radius:30px;
+font-size:.8rem;
+font-weight:600;
+color:#c084fc;
+letter-spacing:1px;
+margin-bottom:20px;
+}
+
+.about-left h2{
+font-size:3rem;
+font-weight:700;
+line-height:1.2;
+margin-bottom:25px;
+}
+
+.about-left h2 span{
+color:#8b5cf6;
+}
+
+.about-text{
+color:#b5b5b5;
+font-size:1rem;
+line-height:1.9;
+margin-bottom:20px;
+}
+
+.about-btn{
+display:inline-flex;
+align-items:center;
+justify-content:center;
+padding:14px 32px;
+background:#8b5cf6;
+color:#fff;
+text-decoration:none;
+border-radius:8px;
+font-weight:600;
+transition:.3s;
+}
+
+.about-btn:hover{
+background:#7c3aed;
+transform:translateY(-3px);
+box-shadow:0 10px 25px rgba(139,92,246,.35);
+}
+
+.about-right{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:22px;
+}
+
+.about-card{
+background:#0d0d15;
+border:1px solid rgba(139,92,246,.25);
+border-radius:18px;
+padding:28px 22px;
+transition:.35s;
+}
+
+.about-card:hover{
+transform:translateY(-8px);
+border-color:#8b5cf6;
+box-shadow:0 15px 35px rgba(139,92,246,.2);
+}
+
+.icon{
+width:60px;
+height:60px;
+display:flex;
+align-items:center;
+justify-content:center;
+background:rgba(139,92,246,.15);
+border-radius:15px;
+font-size:1.5rem;
+color:#a855f7;
+margin-bottom:18px;
+}
+
+.about-card h3{
+font-size:1.2rem;
+margin-bottom:12px;
+}
+
+.about-card p{
+color:#a1a1aa;
+font-size:.95rem;
+line-height:1.7;
+}
+
+@media(max-width:992px){
+.about-container{
+grid-template-columns:1fr;
+gap:50px;
+}
+
+.about-left{
+text-align:center;
+}
+
+.about-right{
+grid-template-columns:repeat(2,1fr);
+}
+}
+
+@media(max-width:768px){
+.about-section{
+padding:90px 0;
+}
+
+.about-left h2{
+font-size:2.4rem;
+}
+
+.about-right{
+grid-template-columns:1fr;
+}
+
+.about-card{
+text-align:center;
+}
+
+.icon{
+margin:0 auto 18px;
+}
+
+.about-btn{
+width:100%;
+}
+}
+
+@media(max-width:480px){
+.about-container{
+width:92%;
+}
+
+.about-left h2{
+font-size:2rem;
+}
+
+.about-text{
+font-size:.95rem;
+}
+
+.section-tag{
+font-size:.7rem;
+padding:7px 15px;
+}
+}

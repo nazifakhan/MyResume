@@ -1,0 +1,55 @@
+:root{
+--bg-color:#050507;
+--card-bg:#0d0d15;
+--navbar-bg:#0d0d15;
+--primary:#8b5cf6;
+--secondary:#c084fc;
+--text-color:#ffffff;
+--text-light:#a1a1aa;
+--border-color:rgba(139,92,246,.25);
+--shadow:0 15px 35px rgba(139,92,246,.2);
+--input-bg:#16161f;
+--hover:#7c3aed;
+--transition:.3s ease;
+}
+
+.light{
+--bg-color:#f8fafc;
+--card-bg:#ffffff;
+--navbar-bg:#ffffff;
+--primary:#7c3aed;
+--secondary:#8b5cf6;
+--text-color:#1e293b;
+--text-light:#475569;
+--border-color:#d4d4d8;
+--shadow:0 10px 25px rgba(0,0,0,.08);
+--input-bg:#f1f5f9;
+--hover:#6d28d9;
+}
+
+.dark{
+--bg-color:#050507;
+--card-bg:#0d0d15;
+--navbar-bg:#0d0d15;
+--primary:#8b5cf6;
+--secondary:#c084fc;
+--text-color:#ffffff;
+--text-light:#a1a1aa;
+--border-color:rgba(139,92,246,.25);
+--shadow:0 15px 35px rgba(139,92,246,.2);
+--input-bg:#16161f;
+--hover:#7c3aed;
+}
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+transition:background-color .3s,color .3s,border-color .3s;
+}
+
+body{
+background:var(--bg-color);
+color:var(--text-color);
+font-family:"Poppins",sans-serif;
+}
